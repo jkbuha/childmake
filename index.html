@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHiLDMAKE — Under Construction</title>
+  <meta name="description" content="Cars. Drawn by a 9-year-old. One kid. One strong talent. Hundreds of drawings.">
+  <meta name="theme-color" content="#008080">
+  <link rel="canonical" href="https://childmake.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://childmake.com/">
+  <meta property="og:title" content="CHiLDMAKE — Under Construction">
+  <meta property="og:description" content="Cars. Drawn by a 9-year-old. One kid. One strong talent. Hundreds of drawings.">
+  <meta property="og:image" content="https://childmake.com/assets/childmake-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="win95-desktop">
+    <div class="hazard-border hazard-top"></div>
+    <div class="hazard-border hazard-bottom"></div>
+    <div class="hazard-border hazard-left"></div>
+    <div class="hazard-border hazard-right"></div>
+    <div class="starfield" aria-hidden="true"></div>
+
+    <div class="win95-window">
+      <div class="win95-titlebar">
+        <span class="win95-titlebar-icon" aria-hidden="true">🚗</span>
+        <span class="win95-titlebar-text">CHiLDMAKE.exe — Under Construction</span>
+        <div class="win95-titlebar-buttons">
+          <button class="win95-btn-chrome" aria-label="Minimise">_</button>
+          <button class="win95-btn-chrome" aria-label="Maximise">□</button>
+          <button class="win95-btn-chrome win95-btn-close" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="win95-menubar">
+        <span class="win95-menu-item"><u>F</u>ile</span>
+        <span class="win95-menu-item"><u>E</u>dit</span>
+        <span class="win95-menu-item"><u>V</u>iew</span>
+        <span class="win95-menu-item"><u>H</u>elp</span>
+      </div>
+
+      <div class="win95-body">
+        <div class="win95-logo-wrap">
+          <img class="win95-logo" src="assets/childmake-logo.png" alt="CHiLDMAKE" width="720" height="108">
+        </div>
+
+        <div class="win95-icon-row" aria-hidden="true">
+          <div class="win95-icon-item"><div class="win95-icon-img win95-icon-hardhat"></div><span class="win95-icon-label">worker.exe</span></div>
+          <div class="win95-icon-item"><div class="win95-icon-img win95-icon-cone"></div><span class="win95-icon-label">cone.sys</span></div>
+          <div class="win95-icon-item"><div class="win95-icon-img win95-icon-wrench"></div><span class="win95-icon-label">tools.dll</span></div>
+          <div class="win95-icon-item"><div class="win95-icon-img win95-icon-sign"></div><span class="win95-icon-label">warning.bmp</span></div>
+          <div class="win95-icon-item"><div class="win95-icon-img win95-icon-car"></div><span class="win95-icon-label">cars.exe</span></div>
+        </div>
+
+        <h1 class="win95-headline">Cars. Drawn by a 9-year-old.<span class="blink-cursor" aria-hidden="true">_</span></h1>
+
+        <div class="win95-marquee-wrap" role="marquee" aria-label="One kid. One strong talent. Hundreds of drawings.">
+          <div class="win95-marquee"><span>One kid. One strong talent. Hundreds of drawings.&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;One kid. One strong talent. Hundreds of drawings.&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;One kid. One strong talent. Hundreds of drawings.&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span></div>
+        </div>
+
+        <div class="win95-dialog">
+          <div class="win95-dialog-titlebar"><span>⚠ System Message</span></div>
+          <div class="win95-dialog-body">
+            <p class="win95-dialog-text blink-text">UNDER CONSTRUCTION</p>
+            <p class="win95-dialog-sub">Check back soon — something great is being built.</p>
+            <div class="win95-dialog-buttons">
+              <button class="win95-push-btn">OK</button>
+              <button class="win95-push-btn">Cancel</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="win95-statusbar">
+          <span class="win95-status-cell">Ready</span>
+          <span class="win95-status-cell">childmake.com</span>
+          <span class="win95-status-cell blink-text">● LOADING...</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="win95-taskbar">
+      <button class="win95-start-btn"><span>🪟</span> <strong>Start</strong></button>
+      <div class="win95-taskbar-divider"></div>
+      <button class="win95-taskbar-item active-task">🚗 CHiLDMAKE.exe</button>
+      <div class="win95-taskbar-spacer"></div>
+      <div class="win95-clock" id="clock"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var el = document.getElementById('clock');
+      function tick() {
+        el.textContent = new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+      }
+      tick();
+      setInterval(tick, 10000);
+    })();
+  </script>
+</body>
+</html>
